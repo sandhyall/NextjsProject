@@ -553,7 +553,7 @@ export default async function ProductPage({ params }) {
           <hr className="border-[#E4D9CF] mb-8" />
 
           <AddToBagButton
-            product={cartProduct}
+            productId={cartProduct.id}
             formattedPrice={formattedPrice}
           />
         </div>
